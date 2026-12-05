@@ -1,0 +1,5 @@
+# Engineering verification
+
+The maintained counting and annotation module passed all 12 offline unit tests on December 3, 2026 in the review environment. The example CLI generated three retained detections from four fictional records, a JSON report, and a 640 x 360 RGB overlay. Python syntax compilation succeeded for the maintained UI, CLI, tests, and sanitized historical source.
+
+These checks validate counting, coordinates, malformed inputs, filtering and rendering. They do not measure detector accuracy or validate the hosted Roboflow endpoint. Streamlit and the inference SDK were not installed in the review environment, so the connected UI was syntax-checked only. No live service requests were sent and the archived `.pt` checkpoint was not deserialized. The example illustrates supplied detection records; no segmentation masks or trained-model performance are claimed. Runtime dependency ranges are proposed, not a fully validated lockfile. The original archive contains a hardcoded API key; revoke or rotate it if still active. The sanitized historical source requires an environment variable instead.

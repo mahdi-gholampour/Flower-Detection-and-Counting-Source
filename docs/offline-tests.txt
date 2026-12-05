@@ -1,0 +1,17 @@
+test_bad_image_size (test_flower.FlowerTests.test_bad_image_size) ... ok
+test_bad_threshold (test_flower.FlowerTests.test_bad_threshold) ... ok
+test_bad_values (test_flower.FlowerTests.test_bad_values) ... ok
+test_center_conversion (test_flower.FlowerTests.test_center_conversion) ... ok
+test_class_counts (test_flower.FlowerTests.test_class_counts) ... ok
+test_clipping (test_flower.FlowerTests.test_clipping) ... ok
+test_confidence (test_flower.FlowerTests.test_confidence) ... ok
+test_empty (test_flower.FlowerTests.test_empty) ... ok
+test_invalid_predictions (test_flower.FlowerTests.test_invalid_predictions) ... ok
+test_outside_removed (test_flower.FlowerTests.test_outside_removed) ... ok
+test_overlay (test_flower.FlowerTests.test_overlay) ... ok
+test_right_bottom_clipping (test_flower.FlowerTests.test_right_bottom_clipping) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK
