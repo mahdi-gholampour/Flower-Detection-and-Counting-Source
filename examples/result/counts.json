@@ -1,0 +1,38 @@
+{
+  "count": 3,
+  "class_counts": {
+    "flower": 3
+  },
+  "detections": [
+    {
+      "class": "flower",
+      "confidence": 0.95,
+      "box": [
+        110,
+        90,
+        210,
+        190
+      ]
+    },
+    {
+      "class": "flower",
+      "confidence": 0.87,
+      "box": [
+        300,
+        150,
+        400,
+        250
+      ]
+    },
+    {
+      "class": "flower",
+      "confidence": 0.91,
+      "box": [
+        460,
+        45,
+        560,
+        145
+      ]
+    }
+  ]
+}
