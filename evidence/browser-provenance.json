@@ -1,0 +1,30 @@
+{
+  "commit": "ce2f1f3493ad2a9913c5b3aaefd1b862254cb655",
+  "run_id": 47347736674,
+  "job_id": 145091746149,
+  "thresholds": [
+    0.1,
+    0.25,
+    0.9,
+    0.96
+  ],
+  "counts": [
+    4,
+    3,
+    2,
+    0
+  ],
+  "scope": "Actual local rendered threshold review from synthetic supplied predictions; not live inference.",
+  "captures": [
+    {
+      "file": "review-1280.jpg",
+      "git_blob_sha": "233347805ace097c1d59221f6215cf94b2dc53b2",
+      "sha256": "b52cf916a851e643f2e5b635e199accb951128493dd10cbf6b89bcdd5626ba6b"
+    },
+    {
+      "file": "review-390.jpg",
+      "git_blob_sha": "517120dfe9f5f519a3ac2182c24f18e06f5a1090",
+      "sha256": "1decdfb52521420bf4c53501f9772ed20a9efa7341b604cc495e185af82e49cb"
+    }
+  ]
+}
