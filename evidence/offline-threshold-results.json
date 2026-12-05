@@ -1,0 +1,130 @@
+{
+  "scope": "Supplied fictional boxes; no neural inference or real-photo accuracy.",
+  "source_sha256": "a4e584a66c28e13fba19ea10c1fced32a5d07fb35cc1b01a3bad829c225ad9d0",
+  "predictions_sha256": "09b1c547b49a85c32f1b5a3dd187ec0333caec63b150db048aef164ae9e6615f",
+  "thresholds": [
+    {
+      "threshold": 0.1,
+      "count": 4,
+      "class_counts": {
+        "flower": 4
+      },
+      "detections": [
+        {
+          "class": "flower",
+          "confidence": 0.95,
+          "box": [
+            110,
+            90,
+            210,
+            190
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.87,
+          "box": [
+            300,
+            150,
+            400,
+            250
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.91,
+          "box": [
+            460,
+            45,
+            560,
+            145
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.12,
+          "box": [
+            10,
+            30,
+            110,
+            130
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 0.25,
+      "count": 3,
+      "class_counts": {
+        "flower": 3
+      },
+      "detections": [
+        {
+          "class": "flower",
+          "confidence": 0.95,
+          "box": [
+            110,
+            90,
+            210,
+            190
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.87,
+          "box": [
+            300,
+            150,
+            400,
+            250
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.91,
+          "box": [
+            460,
+            45,
+            560,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "count": 2,
+      "class_counts": {
+        "flower": 2
+      },
+      "detections": [
+        {
+          "class": "flower",
+          "confidence": 0.95,
+          "box": [
+            110,
+            90,
+            210,
+            190
+          ]
+        },
+        {
+          "class": "flower",
+          "confidence": 0.91,
+          "box": [
+            460,
+            45,
+            560,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 0.96,
+      "count": 0,
+      "class_counts": {},
+      "detections": []
+    }
+  ]
+}
